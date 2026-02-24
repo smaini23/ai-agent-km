@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "source_directory": "Z:\\knowledgebase",
+    "creation_time": "2026-01-29T18:08:22.140711",
+    "total_documents": 8,
+    "processing_stats": {
+      "total_files": 7,
+      "processed_files": 8,
+      "formats": {
+        ".xlsx": 6,
+        ".pptx": 1,
+        ".pdf": 1
+      }
+    },
+    "version": "1.0",
+    "last_updated": "2026-01-29T23:10:40.235417"
+  },
+  "documents": [
+    {
+      "id": "doc_CAH-EMR-Upgrade-Dags",
+      "title": "Cah Emr Upgrade Dags",
+      "content": "Document: CAH-EMR-Upgrade-Dags.xlsx\\n\\nFile Type: .xlsx\\nSize: 86,188 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\CAH-EMR-Upgrade-Dags.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "CAH-EMR-Upgrade-Dags.xlsx",
+        "file_size": 86188,
+        "file_path": "Z:\\knowledgebase\\CAH-EMR-Upgrade-Dags.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.571845"
+      }
+    },
+    {
+      "id": "doc_Commercial_Cost_Savings_2025",
+      "title": "Commercial Cost Savings 2025",
+      "content": "Document: Commercial_Cost_Savings_2025.pptx\\n\\nFile Type: .pptx\\nSize: 1,008,587 bytes\\n\\nThis document contains PowerPoint presentation with slides, charts, and graphics and is available for processing.",
+      "source": "Z:\\knowledgebase\\Commercial_Cost_Savings_2025.pptx",
+      "file_type": ".pptx",
+      "metadata": {
+        "file_name": "Commercial_Cost_Savings_2025.pptx",
+        "file_size": 1008587,
+        "file_path": "Z:\\knowledgebase\\Commercial_Cost_Savings_2025.pptx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.658557"
+      }
+    },
+    {
+      "id": "doc_Infrastructure_Issues_Tracker",
+      "title": "Infrastructure Issues Tracker",
+      "content": "Document: Infrastructure_Issues_Tracker.xlsx\\n\\nFile Type: .xlsx\\nSize: 14,003 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\Infrastructure_Issues_Tracker.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "Infrastructure_Issues_Tracker.xlsx",
+        "file_size": 14003,
+        "file_path": "Z:\\knowledgebase\\Infrastructure_Issues_Tracker.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.761243"
+      }
+    },
+    {
+      "id": "doc_LOB_Monthly_Cost_Distribution",
+      "title": "Lob Monthly Cost Distribution",
+      "content": "Document: LOB_Monthly_Cost_Distribution.xlsx\\n\\nFile Type: .xlsx\\nSize: 1,045,829 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\LOB_Monthly_Cost_Distribution.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "LOB_Monthly_Cost_Distribution.xlsx",
+        "file_size": 1045829,
+        "file_path": "Z:\\knowledgebase\\LOB_Monthly_Cost_Distribution.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.851723"
+      }
+    },
+    {
+      "id": "doc_MWAA_Upgrade_Plan",
+      "title": "Mwaa Upgrade Plan",
+      "content": "Document: MWAA_Upgrade_Plan.xlsx\\n\\nFile Type: .xlsx\\nSize: 38,277 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\MWAA_Upgrade_Plan.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "MWAA_Upgrade_Plan.xlsx",
+        "file_size": 38277,
+        "file_path": "Z:\\knowledgebase\\MWAA_Upgrade_Plan.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.947716"
+      }
+    },
+    {
+      "id": "doc_Ops Excellence Roadmap - 2025",
+      "title": "Ops Excellence Roadmap   2025",
+      "content": "Document: Ops Excellence Roadmap - 2025.xlsx\\n\\nFile Type: .xlsx\\nSize: 298,124 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\Ops Excellence Roadmap - 2025.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "Ops Excellence Roadmap - 2025.xlsx",
+        "file_size": 298124,
+        "file_path": "Z:\\knowledgebase\\Ops Excellence Roadmap - 2025.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:25.040015"
+      }
+    },
+    {
+      "id": "doc_Optimization Tracker",
+      "title": "Optimization Tracker",
+      "content": "Document: Optimization Tracker.xlsx\\n\\nFile Type: .xlsx\\nSize: 6,065,157 bytes\\n\\nThis document contains Excel spreadsheet data with tables, charts, and calculations and is available for processing.",
+      "source": "Z:\\knowledgebase\\Optimization Tracker.xlsx",
+      "file_type": ".xlsx",
+      "metadata": {
+        "file_name": "Optimization Tracker.xlsx",
+        "file_size": 6065157,
+        "file_path": "Z:\\knowledgebase\\Optimization Tracker.xlsx",
+        "modified_time": "2026-01-29T22:55:00",
+        "created_time": "2026-01-29T18:00:24.377632"
+      }
+    },
+    {
+      "id": "doc_EFRM_427768_767577216_01_QP_Physician_Release",
+      "title": "Efrm 427768 767577216 01 Qp Physician Release",
+      "description": "This document contains pdf document data and is available for business analysis.",
+      "content": "Document: EFRM-427768 767577216-01 QP Physician Release.pdf\\n\\nFile Type: .pdf\\nSize: 38,615,517 bytes\\n\\nThis document contains pdf document data and is available for business analysis.",
+      "source": "Z:\\knowledgebase\\EFRM-427768 767577216-01 QP Physician Release.pdf",
+      "file_type": ".pdf",
+      "file_path": "Z:\\knowledgebase\\EFRM-427768 767577216-01 QP Physician Release.pdf",
+      "file_size": 38615517,
+      "metadata": {
+        "file_name": "EFRM-427768 767577216-01 QP Physician Release.pdf",
+        "file_size": 38615517,
+        "file_path": "Z:\\knowledgebase\\EFRM-427768 767577216-01 QP Physician Release.pdf",
+        "modified_time": "2026-01-29T23:00:04.762696",
+        "created_time": "2026-01-29T23:10:40.202416",
+        "file_extension": ".pdf"
+      }
+    }
+  ]
+}

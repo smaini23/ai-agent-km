@@ -1,0 +1,18 @@
+{
+  "model_name": "gpt-3.5-turbo-instruct",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "rerank_model": "ms-marco-MiniLM-L-12-v2",
+  "vector_db_path": "knowledge_base/vector_db.index",
+  "max_context_length": 4000,
+  "temperature": 0.1,
+  "top_k_results": 10,
+  "enable_reranking": true,
+  "rerank_top_k": 5,
+  "chunk_size": 512,
+  "chunk_overlap": 50,
+  "similarity_threshold": 0.7,
+  "enable_compliance_check": true,
+  "enable_citation_tracking": true,
+  "max_query_length": 1000,
+  "response_format": "detailed"
+}

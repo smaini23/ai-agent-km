@@ -1,0 +1,58 @@
+{
+  "max_response_words": 180,
+  "min_confidence_threshold": 0.75,
+  "enable_compliance_check": true,
+  "processing_timeout": 30,
+  "log_level": "INFO",
+  "log_file": null,
+  "organization_name": "Enterprise Knowledge Systems",
+  "citation_format": "[{title} – {location}]",
+  "enable_audit_log": true,
+  "retriever": {
+    "min_candidates": 6,
+    "vector_model": "text-embedding-ada-002",
+    "lexical_weight": 0.3,
+    "vector_weight": 0.7,
+    "max_tokens": 512,
+    "similarity_threshold": 0.6,
+    "approved_repositories": [
+      "/enterprise/sharepoint",
+      "/enterprise/docs",
+      "/enterprise/sop",
+      "/enterprise/policies",
+      "/enterprise/procedures"
+    ]
+  },
+  "reranker": {
+    "model_name": "ms-marco-MiniLM-L-12-v2",
+    "top_k": 5,
+    "score_threshold": 0.1,
+    "max_input_length": 512,
+    "batch_size": 32,
+    "explain_scores": false
+  },
+  "synthesizer": {
+    "max_words": 180,
+    "min_confidence": 0.7,
+    "citation_style": "[{title} – {location}]",
+    "enable_conflict_detection": true,
+    "prefer_authoritative": true,
+    "dedup_similarity_threshold": 0.85
+  },
+  "validator": {
+    "min_confidence_threshold": 0.75,
+    "consistency_weight": 0.4,
+    "attribution_weight": 0.3,
+    "style_weight": 0.3,
+    "require_citations": true,
+    "executive_tone": true
+  },
+  "compliance": {
+    "enable_pii_detection": true,
+    "enable_classification": true,
+    "enable_export_control": true,
+    "default_classification": "internal",
+    "audit_all_access": true,
+    "redaction_marker": "[REDACTED]"
+  }
+}

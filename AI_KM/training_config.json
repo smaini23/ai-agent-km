@@ -1,0 +1,35 @@
+{
+  "chunk_size": 512,
+  "chunk_overlap": 50,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "output_dir": "knowledge_base",
+  "fine_tune": false,
+  "training_settings": {
+    "batch_size": 32,
+    "epochs": 3,
+    "learning_rate": 2e-5,
+    "warmup_steps": 100
+  },
+  "retrieval_settings": {
+    "top_k_candidates": 20,
+    "similarity_threshold": 0.3,
+    "rerank_top_k": 5
+  },
+  "supported_formats": [
+    ".pdf",
+    ".docx", 
+    ".doc",
+    ".txt",
+    ".md",
+    ".xlsx",
+    ".csv",
+    ".html",
+    ".pptx"
+  ],
+  "preprocessing": {
+    "remove_headers_footers": true,
+    "clean_whitespace": true,
+    "extract_tables": true,
+    "extract_images": false
+  }
+}

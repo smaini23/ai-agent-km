@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Test</title>
+</head>
+<body>
+    <h1>JavaScript Test</h1>
+    <input type="text" id="testInput" placeholder="Type something">
+    <button onclick="testFunction()">Test</button>
+    <div id="output"></div>
+    
+    <script>
+        console.log('JavaScript is running!');
+        
+        function testFunction() {
+            console.log('Button clicked!');
+            const input = document.getElementById('testInput');
+            const output = document.getElementById('output');
+            output.innerHTML = 'You typed: ' + input.value;
+            
+            // Test fetch
+            fetch('http://127.0.0.1:8089/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: 'session_id=test&message=hello'
+            }).then(response => response.text())
+              .then(data => {
+                  output.innerHTML += '<br>Server response: ' + data;
+              }).catch(error => {
+                  output.innerHTML += '<br>Error: ' + error;
+              });
+        }
+        
+        window.onload = function() {
+            console.log('Page loaded!');
+            document.getElementById('output').innerHTML = 'Page loaded successfully!';
+        };
+    </script>
+</body>
+</html>
